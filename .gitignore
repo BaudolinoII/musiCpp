@@ -1,0 +1,15 @@
+# Build output (Visual Studio)
+Debug/
+Release/
+x64/
+
+# Binaries and debug symbols
+*.exe
+*.obj
+*.pdb
+
+# Python cache
+__pycache__/
+
+# Thesis writing
+Redaccion/
